@@ -9,3 +9,7 @@ trait是rust中非常重要的一个特性，其主要扮演两个角色：协�
 在trait中，可能会添加一个关联类型，用来绑定当前trait中，内部数据的类型。语法为 `type Item = some_type`。
 比如Iterator数据结构，就有一个Item关联类型，如下图所示。
 ![image](https://github.com/user-attachments/assets/74b2f3ea-b3c6-41d0-acfd-b2fd384d66a3)
+
+### 2.2 完全限定语法与消歧义
+
+### 2.3 **Iterator中的默认类型参数**
