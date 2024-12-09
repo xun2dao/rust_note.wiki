@@ -1,3 +1,5 @@
 Welcome to the rust_note wiki!
 Rust学习笔记
-[trait](https://github.com/xun2dao/rust_note/wiki/trait)
+
+
+1. [trait](https://github.com/xun2dao/rust_note/wiki/trait)
