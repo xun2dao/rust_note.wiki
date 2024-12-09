@@ -13,3 +13,26 @@ trait是rust中非常重要的一个特性，其主要扮演两个角色：协�
 ### 2.2 完全限定语法与消歧义
 
 ### 2.3 **Iterator中的默认类型参数**
+
+### 2.4 trait之间的依赖
+trait之间可能存在依赖，比如，要实现某个trait A，需要类型B已经实现了trait C。
+我们可以这样定义有依赖的trait:
+```rust
+pub trait A : C { // trait A依赖trait C
+    fn some_func(&self){
+    }
+}
+
+#[derive(C)] // 如果B没有实现trait C，编译器会直接报错
+struct B {
+}
+
+impl A for B {
+    fn some_func(&self) {
+    }
+}
+
+
+
+
+```
