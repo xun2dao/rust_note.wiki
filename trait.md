@@ -32,6 +32,11 @@ impl A for B {
     }
 }
 
+### 2.5 newtype 模式：为外部类型实现外部trait
+
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/f9dba909-b2a4-4a2c-9759-f9e58924c9d1">
+
 
 
 
